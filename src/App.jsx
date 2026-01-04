@@ -63,7 +63,7 @@ function App() {
         }}>
           <h2>Contact Us</h2>
           <p>📞 Phone: +91 9843113851</p>
-          <p>📍 Location: Tamil Nadu, India</p>
+          <p>📍 Location: Trichy,Tamil Nadu, India</p>
         </div>
       </section>
 
